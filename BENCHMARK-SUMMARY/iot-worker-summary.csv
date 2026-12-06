@@ -1,0 +1,5 @@
+scenario,version,actual_s,stack_reserved_B,worker_peak_B,remaining_B,min_sampled_heap_B,echo_rows,operations,sensor_rows
+A,V4,3601,4096,3772,324,152340,3601,14404,180061
+A,V5,3602,4096,2276,1820,152328,3602,14408,180109
+B,V5,901,2560,2280,280,153884,901,3604,45057
+B,V4,901,4096,3764,332,154300,901,3604,45060
